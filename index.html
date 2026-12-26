@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>شركة وصول | للدعاية والإعلان والتسويق الإلكتروني</title>
   <meta name="description" content="شركة وصول في مكة، السعودية للدعاية والإعلان وجميع خدمات التسويق الإلكتروني: إدارة حسابات السوشيال ميديا، الحملات الإعلانية الممولة، الهوية البصرية، SEO، وتصميم المواقع. للتواصل: 0543287359" />
-  <meta name="theme-color" content="#0d0a04" />
+  <meta name="theme-color" content="#000000" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="favicon.png" />
   <meta property="og:type" content="website" />
@@ -26,20 +26,20 @@
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --ink-950: #0d0a04;
-      --ink-900: #171106;
-      --ink-800: #241a09;
-      --ink-700: #3a2a0e;
+      --ink-950: #000000;
+      --ink-900: #0a0a0a;
+      --ink-800: #111111;
+      --ink-700: #111111;
       --gold-300: #f5d67b;
-      --gold-400: #f5b841;
+      --gold-400: #d4af37;
       --gold-500: #d4af37;
       --gold-600: #8c6a1f;
-      --text-main: #faf6ec;
-      --text-muted: #d9c9a3;
-      --text-soft: #bfae86;
+      --text-main: #e8dcc0;
+      --text-muted: #d8c9a3;
+      --text-soft: #b8a97f;
       --border-subtle: rgba(212, 175, 55, 0.18);
-      --border-line: rgba(255, 255, 255, 0.08);
-      --shadow-elevated: 0 24px 60px rgba(20, 14, 2, 0.5);
+      --border-line: rgba(212, 175, 55, 0.25);
+      --shadow-elevated: 0 8px 18px rgba(0, 0, 0, 0.35);
       --radius-lg: 20px;
       --radius-md: 14px;
       --radius-sm: 10px;
@@ -61,8 +61,8 @@
       font-family: 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
       background-color: var(--ink-950);
       background-image:
-        radial-gradient(ellipse 75% 45% at 15% 0%, rgba(212, 175, 55, 0.11), transparent 60%),
-        radial-gradient(ellipse 70% 55% at 88% 12%, rgba(166, 124, 46, 0.35), transparent 65%);
+        radial-gradient(ellipse 75% 45% at 15% 0%, transparent, transparent 60%),
+        radial-gradient(ellipse 70% 55% at 88% 12%, transparent, transparent 65%);
       color: var(--text-main);
       line-height: 1.75;
       overflow-x: hidden;
@@ -90,7 +90,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(13, 10, 4, 0.84);
+      background: rgba(0, 0, 0, 0.84);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border-line);
@@ -98,7 +98,7 @@
     }
 
     .site-header.scrolled {
-      background: rgba(13, 10, 4, 0.96);
+      background: rgba(0, 0, 0, 0.96);
       border-bottom-color: var(--border-subtle);
     }
 
@@ -121,7 +121,7 @@
       width: 48px;
       height: 48px;
       border-radius: 12px;
-      background: #120d04;
+      background: #000000;
       border: 1px solid rgba(212, 175, 55, 0.4);
       overflow: hidden;
       display: grid;
@@ -229,24 +229,24 @@
     }
 
     .btn-gold {
-      background: linear-gradient(135deg, var(--gold-300) 0%, var(--gold-500) 100%);
+      background: var(--gold-500);
       color: var(--ink-950);
-      box-shadow: 0 10px 26px rgba(212, 175, 55, 0.22);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
     }
 
     .btn-gold:hover {
       transform: translateY(-2px);
-      box-shadow: 0 14px 32px rgba(212, 175, 55, 0.32);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
     }
 
     .btn-outline {
-      background: rgba(255, 255, 255, 0.03);
+      background: #111111;
       border-color: var(--border-subtle);
       color: var(--text-main);
     }
 
     .btn-outline:hover {
-      background: rgba(212, 175, 55, 0.1);
+      background: #111111;
       border-color: var(--gold-400);
       color: var(--gold-300);
       transform: translateY(-2px);
@@ -262,7 +262,7 @@
       width: 42px;
       height: 42px;
       border-radius: 10px;
-      background: rgba(255, 255, 255, 0.04);
+      background: #111111;
       border: 1px solid var(--border-line);
       color: var(--text-main);
       cursor: pointer;
@@ -336,7 +336,7 @@
 
     /* Hero visual panel */
     .hero-panel {
-      background: linear-gradient(160deg, var(--ink-800) 0%, var(--ink-900) 100%);
+      background: var(--ink-800);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-lg);
       padding: 32px;
@@ -353,7 +353,7 @@
       width: 220px;
       height: 220px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(212, 175, 55, 0.16), transparent 70%);
+      background: radial-gradient(circle, transparent, transparent 70%);
       pointer-events: none;
     }
 
@@ -383,7 +383,7 @@
       gap: 14px;
       padding: 14px 16px;
       border-radius: var(--radius-sm);
-      background: rgba(255, 255, 255, 0.03);
+      background: #111111;
       border: 1px solid var(--border-line);
     }
 
@@ -391,7 +391,7 @@
       width: 36px;
       height: 36px;
       border-radius: 9px;
-      background: rgba(212, 175, 55, 0.14);
+      background: #111111; border: 1px solid rgba(212, 175, 55, 0.35);
       color: var(--gold-300);
       display: grid;
       place-items: center;
@@ -468,7 +468,7 @@
     }
 
     .section-alt {
-      background: rgba(23, 17, 6, 0.55);
+      background: #0a0a0a;
       border-block: 1px solid var(--border-line);
     }
 
@@ -517,14 +517,14 @@
     .service-card:hover {
       transform: translateY(-5px);
       border-color: var(--border-subtle);
-      box-shadow: 0 18px 40px rgba(20, 14, 2, 0.45);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
     }
 
     .service-icon {
       width: 50px;
       height: 50px;
       border-radius: 12px;
-      background: rgba(212, 175, 55, 0.12);
+      background: #111111;
       color: var(--gold-300);
       display: grid;
       place-items: center;
@@ -656,7 +656,7 @@
     }
 
     .contact-info-card {
-      background: linear-gradient(160deg, var(--ink-800), var(--ink-900));
+      background: var(--ink-800);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-lg);
       padding: 36px 32px;
@@ -690,7 +690,7 @@
       gap: 14px;
       padding: 14px 16px;
       border-radius: var(--radius-sm);
-      background: rgba(255, 255, 255, 0.03);
+      background: #111111;
       border: 1px solid var(--border-line);
       transition: border-color 0.2s ease;
     }
@@ -703,7 +703,7 @@
       width: 42px;
       height: 42px;
       border-radius: 10px;
-      background: rgba(212, 175, 55, 0.14);
+      background: #111111; border: 1px solid rgba(212, 175, 55, 0.35);
       color: var(--gold-300);
       display: grid;
       place-items: center;
@@ -773,7 +773,7 @@
       width: 100%;
       padding: 12px 14px;
       border-radius: var(--radius-sm);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.35);
       background: var(--ink-950);
       color: var(--text-main);
       font-size: 0.95rem;
@@ -782,12 +782,12 @@
     }
 
     .form-control::placeholder {
-      color: #a08d5f;
+      color: #8c6a1f;
     }
 
     .form-control:focus {
       border-color: var(--gold-400);
-      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.16);
+      box-shadow: 0 0 0 3px transparent;
     }
 
     textarea.form-control {
@@ -807,7 +807,7 @@
       margin-top: 14px;
       padding: 12px 16px;
       border-radius: var(--radius-sm);
-      background: rgba(212, 175, 55, 0.12);
+      background: #111111;
       border: 1px solid var(--border-subtle);
       color: var(--gold-300);
       font-size: 0.9rem;
@@ -868,7 +868,7 @@
       width: 56px;
       height: 56px;
       border-radius: 50%;
-      background: linear-gradient(135deg, var(--gold-300), var(--gold-500));
+      background: var(--gold-500);
       color: var(--ink-950);
       display: grid;
       place-items: center;
@@ -959,7 +959,7 @@
         padding-block: 64px;
       }
     }
-  img, video { filter: sepia(0.9) saturate(1.5) hue-rotate(-12deg); }</style>
+  body, .hero-panel { background-image: none; } h1, h2, h3, .brand-text strong { color: #d4af37; } .brand-mark, .hero-logo-wrap { background: #000000; } img, video { filter: none; mix-blend-mode: lighten; background: #000000; }</style>
 </head>
 <body>
 
